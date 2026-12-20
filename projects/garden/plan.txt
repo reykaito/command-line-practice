@@ -1,0 +1,6 @@
+Bed 1: potatoes
+Bed 2: beans and peas
+Bed 3: onions and garlic
+Bed 4: brassicas
+Bed 5: tomatoes (greenhouse)
+Bed 6: herbs
