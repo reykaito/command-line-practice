@@ -1,0 +1,12 @@
+2026-11-02 09:12:40 warning disk usage at 81%
+2026-11-02 10:03:11 error could not send email: timeout
+2026-11-02 11:45:02 info backup finished
+2026-11-02 13:20:57 error page not found: /old-page.html
+2026-11-02 15:08:33 warning slow response from shop.html
+2026-11-02 18:30:00 info backup finished
+2026-11-03 08:15:19 error could not send email: timeout
+2026-11-03 09:47:05 warning disk usage at 84%
+2026-11-03 12:01:44 error page not found: /old-page.html
+2026-11-03 14:22:10 info backup finished
+2026-11-03 16:40:38 error permission denied: /admin
+2026-11-03 19:05:51 warning disk usage at 88%
