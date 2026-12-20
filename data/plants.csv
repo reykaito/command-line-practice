@@ -1,0 +1,25 @@
+name,kind,water_every_days,height_cm,room
+basil,herb,2,30,kitchen
+mint,herb,2,40,kitchen
+parsley,herb,3,25,kitchen
+rosemary,herb,7,60,patio
+thyme,herb,7,20,patio
+chives,herb,3,30,kitchen
+aloe,succulent,14,45,bedroom
+jade,succulent,14,70,lounge
+cactus,succulent,21,15,office
+echeveria,succulent,14,10,office
+fern,foliage,3,50,bathroom
+pothos,foliage,7,120,lounge
+monstera,foliage,7,150,lounge
+calathea,foliage,4,60,bedroom
+ivy,foliage,5,90,hall
+peace lily,flowering,5,55,office
+orchid,flowering,7,35,bathroom
+geranium,flowering,3,40,patio
+lavender,flowering,7,50,patio
+begonia,flowering,4,30,hall
+tomato,vegetable,1,180,greenhouse
+chilli,vegetable,2,60,greenhouse
+lettuce,vegetable,1,20,greenhouse
+courgette,vegetable,1,70,greenhouse
